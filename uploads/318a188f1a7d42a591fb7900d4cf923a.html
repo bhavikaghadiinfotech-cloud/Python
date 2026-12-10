@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Interior Fit-Out Dubai | Residential, Commercial &amp; Managed Communities | PerfectSpace Fitouts</title>
+<meta name="description" content="PerfectSpace Fitouts delivers interior fit-out, renovation, landscaping, and design-build for residential, commercial, and managed community projects across Dubai. Fixed price. Fixed programme. One contact.">
+<style>
+:root{
+  --black:#141414;--ink:#1a1a1a;--charcoal:#2b2b2b;--grey:#6b6b6b;
+  --lg:#9a9a9a;--line:#e4e0d8;--paper:#faf8f3;--paper2:#f3efe6;
+  --white:#fff;--gold:#c9a84c;--gold-d:#a8863a;--gold-s:#ede3c8;
+  --max:1240px;--g:clamp(1.25rem,4vw,4rem);
+  --serif:Georgia,"Times New Roman",Palatino,serif;
+  --sans:"Helvetica Neue",Helvetica,Arial,sans-serif;
+}
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{font-family:var(--sans);color:var(--ink);background:var(--paper);
+  font-size:17px;line-height:1.72;-webkit-font-smoothing:antialiased;}
+h1,h2,h3,h4{font-family:var(--serif);font-weight:normal;line-height:1.08;letter-spacing:-.01em;}
+a{color:inherit;text-decoration:none;}
+img{max-width:100%;display:block;}
+.wrap{max-width:var(--max);margin:0 auto;padding-left:var(--g);padding-right:var(--g);}
+
+/* ref banner */
+.ref-banner{background:var(--ink);color:var(--paper);font-size:.67rem;letter-spacing:.2em;
+  text-transform:uppercase;text-align:center;padding:.5rem 1rem;font-weight:700;}
+.ref-banner span{color:var(--gold);}
+
+/* header */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(250,248,243,.97);
+  border-bottom:1px solid var(--line);backdrop-filter:blur(4px);}
+.nav{display:flex;align-items:center;justify-content:space-between;height:78px;}
+.nav-logo img{height:44px;width:auto;}
+.nav-links{display:flex;gap:2.4rem;align-items:center;}
+.nav-links a{font-size:.72rem;letter-spacing:.15em;text-transform:uppercase;
+  color:var(--charcoal);position:relative;padding:.3rem 0;}
+.nav-links a::after{content:"";position:absolute;left:0;bottom:-2px;height:1px;
+  width:0;background:var(--gold);transition:width .25s;}
+.nav-links a:hover::after,.nav-links a.active::after{width:100%;}
+.nav-links a.active{color:var(--ink);}
+.nav-cta{border:1.5px solid var(--ink)!important;padding:.5rem 1.2rem!important;
+  transition:all .25s;}
+.nav-cta::after{display:none!important;}
+.nav-cta:hover{background:var(--ink);color:var(--paper)!important;}
+
+/* buttons */
+.btn{display:inline-block;font-size:.72rem;letter-spacing:.15em;text-transform:uppercase;
+  font-weight:700;padding:.95rem 2rem;border:1.5px solid var(--ink);
+  background:var(--ink);color:var(--paper);cursor:pointer;transition:all .25s;}
+.btn:hover{background:transparent;color:var(--ink);}
+.btn-ghost{background:transparent;color:var(--ink);}
+.btn-ghost:hover{background:var(--ink);color:var(--paper);}
+.btn-gold{background:var(--gold);border-color:var(--gold);color:var(--ink);}
+.btn-gold:hover{background:var(--gold-d);border-color:var(--gold-d);color:#fff;}
+.btn-row{display:flex;gap:1rem;flex-wrap:wrap;}
+.btn-sm{font-size:.67rem;padding:.65rem 1.4rem;}
+
+/* eyebrow */
+.eyebrow{font-family:var(--sans);font-size:.7rem;letter-spacing:.26em;
+  text-transform:uppercase;color:var(--gold-d);font-weight:700;display:inline-block;}
+
+/* sections */
+.section{padding:clamp(3.5rem,8vw,6.5rem) 0;}
+.section.alt{background:var(--paper2);}
+.section.dark{background:var(--ink);color:var(--paper);}
+.sh{max-width:720px;margin-bottom:2.8rem;}
+.sh h2{font-size:clamp(1.9rem,3.8vw,3rem);margin:.6rem 0 .85rem;}
+.sh p{color:var(--grey);font-size:1.04rem;}
+.sh.center{text-align:center;margin-left:auto;margin-right:auto;}
+.sh.white h2,.sh.white .eyebrow{color:var(--paper);}
+.sh.white .eyebrow{color:var(--gold);}
+.sh.white p{color:rgba(250,248,243,.72);}
+
+/* hero */
+.hero{min-height:90vh;display:flex;align-items:center;
+  background:var(--ink);color:var(--paper);position:relative;overflow:hidden;}
+.hero-bg{position:absolute;inset:0;
+  background:linear-gradient(165deg,rgba(20,20,20,.44),rgba(20,20,20,.84)),
+    repeating-linear-gradient(45deg,#1b1b1b 0,#1b1b1b 2px,#1e1e1e 2px,#1e1e1e 26px);
+  display:flex;align-items:flex-end;justify-content:center;padding-bottom:1.5rem;}
+.hero-bg .phl{color:rgba(255,255,255,.11);letter-spacing:.28em;
+  font-size:.62rem;text-transform:uppercase;}
+.hero-body{position:relative;z-index:2;max-width:900px;padding:3rem 0;}
+.hero-body .eyebrow{color:var(--gold);margin-bottom:1.2rem;}
+.hero-body h1{font-size:clamp(2.6rem,6vw,5rem);color:var(--paper);
+  margin:0 0 1.4rem;line-height:1.04;}
+.hero-body p.lead{font-size:clamp(1rem,1.8vw,1.2rem);
+  color:rgba(250,248,243,.88);max-width:620px;line-height:1.72;}
+.hero-body .btn-row{margin-top:2.4rem;}
+.hero-body .btn-ghost{color:var(--paper);border-color:rgba(250,248,243,.48);}
+.hero-body .btn-ghost:hover{background:var(--paper);color:var(--ink);
+  border-color:var(--paper);}
+
+/* page band */
+.page-band{background:var(--ink);color:var(--paper);
+  padding:clamp(3rem,7vw,5rem) 0;}
+.page-band .eyebrow{color:var(--gold);margin-bottom:.9rem;}
+.page-band h1{font-size:clamp(2.2rem,5vw,3.8rem);color:var(--paper);
+  margin:0 0 1.1rem;line-height:1.06;}
+.page-band p{font-size:1.06rem;color:rgba(250,248,243,.78);max-width:640px;}
+
+/* proof grid (How We Work) */
+.proof-grid{display:grid;grid-template-columns:repeat(3,1fr);
+  gap:1px;background:var(--line);}
+.proof-item{background:var(--paper);padding:2.3rem 1.9rem;}
+.proof-item h3{font-size:1.18rem;margin-bottom:.75rem;
+  padding-top:.85rem;border-top:2px solid var(--gold);}
+.proof-item p{font-size:.96rem;color:var(--grey);line-height:1.68;}
+
+/* crisis strip */
+.crisis-strip{background:var(--paper2);border-top:1px solid var(--line);
+  border-bottom:1px solid var(--line);padding:2.8rem 0;}
+.crisis-inner{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center;}
+.crisis-label{font-size:.7rem;letter-spacing:.22em;text-transform:uppercase;
+  color:var(--gold-d);font-weight:700;margin-bottom:.6rem;}
+.crisis-inner h3{font-size:1.6rem;margin-bottom:.9rem;}
+.crisis-inner p{font-size:.97rem;color:var(--grey);line-height:1.72;}
+
+/* project filter */
+.filter-bar{border-bottom:1px solid var(--line);background:var(--paper2);}
+.filter-bar-inner{display:flex;gap:0;}
+.filter-btn{padding:1rem 1.8rem;font-size:.7rem;letter-spacing:.15em;
+  text-transform:uppercase;font-weight:600;border:none;background:none;
+  cursor:pointer;color:var(--grey);border-bottom:2px solid transparent;
+  font-family:var(--sans);transition:color .15s,border-color .15s;}
+.filter-btn:hover{color:var(--ink);}
+.filter-btn.active{color:var(--ink);border-bottom-color:var(--ink);}
+
+/* project grid */
+.proj-grid{display:grid;grid-template-columns:repeat(3,1fr);
+  gap:1px;background:var(--line);}
+.proj-card{background:var(--paper);}
+.proj-card[data-type="commercial"]{display:none;}
+.proj-card[data-type="managed"]{display:none;}
+.proj-thumb{aspect-ratio:4/3;background:var(--paper2);
+  overflow:hidden;display:flex;align-items:center;justify-content:center;}
+.proj-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .4s;}
+.proj-card:hover .proj-thumb img{transform:scale(1.04);}
+.proj-thumb .phl{color:var(--lg);font-size:.63rem;letter-spacing:.16em;
+  text-transform:uppercase;text-align:center;padding:1rem;}
+.proj-body{padding:1.3rem 1.45rem 1.7rem;}
+.proj-body .tag{font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--gold-d);font-weight:600;display:block;margin-bottom:.4rem;}
+.proj-body h3{font-size:1.03rem;margin-bottom:.55rem;}
+.proj-body p{font-size:.91rem;color:var(--grey);line-height:1.6;}
+.proj-body .ptags{display:flex;gap:.4rem;flex-wrap:wrap;margin-top:.7rem;}
+.proj-body .ptag{font-size:.62rem;letter-spacing:.08em;text-transform:uppercase;
+  border:1px solid var(--line);padding:.25rem .6rem;color:var(--grey);}
+.proj-pending{display:none;}
+.proj-pending.show{display:block;}
+
+/* services page */
+.svc-row{display:grid;grid-template-columns:260px 1fr;gap:3rem;
+  padding:3.2rem 0;border-bottom:1px solid var(--line);}
+.svc-row:last-child{border-bottom:none;}
+.svc-row .idx{font-size:.67rem;letter-spacing:.2em;text-transform:uppercase;
+  color:var(--gold-d);font-weight:600;display:block;margin-bottom:.55rem;}
+.svc-row .label h2{font-size:1.55rem;line-height:1.1;}
+.svc-row .copy p{font-size:1rem;line-height:1.75;margin-bottom:1rem;color:var(--grey);}
+.svc-row .copy p:first-child{color:var(--ink);font-size:1.08rem;}
+.svc-row .copy p:last-child{margin-bottom:0;}
+.svc-row .suit{font-size:.87rem!important;padding:.85rem 1.1rem;
+  background:var(--gold-s);border-left:2px solid var(--gold);
+  color:var(--gold-d)!important;line-height:1.6!important;margin-top:.4rem;}
+.anchor{scroll-margin-top:90px;}
+
+/* client types grid */
+.client-grid{display:grid;grid-template-columns:repeat(2,1fr);
+  gap:1px;background:var(--line);}
+.client-card{background:var(--paper);padding:2.4rem 2rem;}
+.client-card h3{font-size:1.2rem;margin-bottom:.8rem;
+  padding-top:.85rem;border-top:2px solid var(--gold);}
+.client-card p{font-size:.95rem;color:var(--grey);line-height:1.68;}
+
+/* steps */
+.steps-grid{display:grid;grid-template-columns:repeat(5,1fr);
+  gap:1px;background:var(--line);}
+.step{background:var(--paper2);padding:1.9rem 1.5rem;}
+.step-num{font-family:var(--serif);font-size:1.9rem;color:var(--gold-s);
+  line-height:1;display:block;margin-bottom:.85rem;}
+.step h3{font-size:.97rem;margin-bottom:.55rem;}
+.step p{font-size:.87rem;color:var(--grey);line-height:1.62;}
+.step .out{font-size:.76rem;color:var(--gold-d);font-weight:600;
+  margin-top:.75rem;display:block;}
+
+/* FAQ */
+.faq{max-width:780px;}
+.faq.center{margin:0 auto;}
+.faq details{border-bottom:1px solid var(--line);}
+.faq summary{display:flex;justify-content:space-between;align-items:center;
+  padding:1.2rem 0;cursor:pointer;list-style:none;
+  font-size:.99rem;font-weight:600;color:var(--ink);gap:1rem;}
+.faq summary::-webkit-details-marker{display:none;}
+.faq summary:hover{color:var(--gold-d);}
+.ico{font-size:1.25rem;font-weight:300;color:var(--lg);flex-shrink:0;
+  transition:transform .2s;}
+details[open] .ico{transform:rotate(45deg);}
+.faq details p{font-size:.96rem;color:var(--grey);padding:0 0 1.2rem;line-height:1.74;}
+
+/* client FAQ tabs */
+.faq-tabs{display:flex;gap:0;border-bottom:1px solid var(--line);margin-bottom:2rem;}
+.faq-tab{padding:.85rem 1.5rem;font-size:.7rem;letter-spacing:.13em;
+  text-transform:uppercase;font-weight:600;border:none;background:none;
+  cursor:pointer;color:var(--grey);border-bottom:2px solid transparent;
+  font-family:var(--sans);transition:color .15s,border-color .15s;}
+.faq-tab:hover{color:var(--ink);}
+.faq-tab.active{color:var(--ink);border-bottom-color:var(--gold);}
+.faq-panel{display:none;}
+.faq-panel.active{display:block;}
+
+/* testimonials */
+.quote-grid{display:grid;grid-template-columns:repeat(3,1fr);
+  gap:1px;background:var(--line);}
+.quote{background:var(--paper2);padding:2.1rem 1.8rem;border-top:2px solid var(--gold);}
+.quote-ph{height:100%;min-height:140px;background:var(--paper2);
+  border-top:2px solid var(--line);}
+.who{margin-top:1.2rem;font-size:.76rem;letter-spacing:.1em;
+  text-transform:uppercase;color:var(--lg);font-weight:500;}
+
+/* contact */
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:4rem;}
+.cf label{display:block;font-size:.7rem;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--charcoal);margin-bottom:.38rem;font-weight:500;}
+.cf input,.cf select,.cf textarea{width:100%;padding:.82rem .95rem;
+  border:1px solid var(--line);background:var(--white);
+  font-family:var(--sans);font-size:.96rem;margin-bottom:1.35rem;
+  color:var(--ink);outline:none;transition:border-color .2s;}
+.cf input:focus,.cf select:focus,.cf textarea:focus{border-color:var(--gold);}
+.cf textarea{min-height:120px;resize:vertical;}
+.cd{border-top:2px solid var(--gold);padding-top:1rem;margin-bottom:1.8rem;}
+.cd h4{font-family:var(--sans);font-size:.68rem;letter-spacing:.18em;
+  text-transform:uppercase;color:var(--gold-d);margin-bottom:.4rem;font-weight:600;}
+.cd p,.cd a{font-size:1.02rem;color:var(--ink);}
+.cd .sub{font-size:.86rem;color:var(--grey);margin-top:.25rem;}
+.what-next{background:var(--paper2);border-left:2px solid var(--gold);
+  padding:1.4rem 1.7rem;margin-top:1.8rem;}
+.what-next h4{font-family:var(--sans);font-size:.68rem;letter-spacing:.18em;
+  text-transform:uppercase;color:var(--gold-d);margin-bottom:.9rem;font-weight:600;}
+.what-next ol{padding-left:1.15rem;}
+.what-next li{font-size:.92rem;color:var(--grey);line-height:1.65;margin-bottom:.45rem;}
+
+/* cta band */
+.cta-band{background:var(--ink);color:var(--paper);
+  padding:clamp(3.8rem,8vw,6rem) 0;text-align:center;}
+.cta-band h2{font-size:clamp(1.9rem,4vw,3rem);margin-bottom:.9rem;}
+.cta-band p{color:rgba(250,248,243,.7);max-width:560px;margin:0 auto 2.3rem;
+  font-size:1.05rem;}
+.cta-band .btn-ghost{color:var(--paper);border-color:rgba(250,248,243,.44);}
+.cta-band .btn-ghost:hover{background:var(--paper);color:var(--ink);
+  border-color:var(--paper);}
+
+/* footer */
+.site-footer{background:var(--ink);color:var(--paper);
+  padding:clamp(3rem,6vw,4.5rem) 0 1.8rem;}
+.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:2.8rem;
+  padding-bottom:2.3rem;border-bottom:1px solid rgba(255,255,255,.09);}
+.footer-logo img{height:30px;width:auto;margin-bottom:1.2rem;}
+.footer-desc{font-size:.86rem;color:rgba(250,248,243,.48);
+  line-height:1.68;margin-bottom:1.3rem;}
+/* BCCD in footer */
+.footer-bccd{display:flex;align-items:center;gap:.75rem;margin-bottom:1.2rem;
+  padding:.85rem 1rem;border:1px solid rgba(255,255,255,.1);}
+.footer-bccd .bccd-img{width:36px;height:36px;background:rgba(255,255,255,.12);
+  border-radius:50%;display:flex;align-items:center;justify-content:center;
+  font-size:.46rem;text-transform:uppercase;letter-spacing:.07em;
+  color:rgba(255,255,255,.4);text-align:center;flex-shrink:0;}
+/* Replace .footer-bccd .bccd-img with <img> tag when official BCCD badge is obtained */
+.footer-bccd .bccd-copy{font-size:.76rem;line-height:1.45;}
+.footer-bccd .bccd-copy strong{color:rgba(250,248,243,.75);font-weight:600;display:block;}
+.footer-bccd .bccd-copy span{color:rgba(250,248,243,.38);}
+.footer-social{display:flex;gap:.65rem;}
+.footer-social a{display:flex;align-items:center;justify-content:center;
+  width:30px;height:30px;border:1px solid rgba(255,255,255,.18);
+  font-size:.65rem;color:rgba(250,248,243,.48);transition:all .2s;}
+.footer-social a:hover{border-color:var(--paper);color:var(--paper);}
+.fc h4{font-family:var(--sans);font-size:.66rem;letter-spacing:.18em;
+  text-transform:uppercase;color:rgba(250,248,243,.33);
+  font-weight:600;margin-bottom:1rem;}
+.fc a{display:block;font-size:.9rem;color:rgba(250,248,243,.58);
+  margin-bottom:.6rem;transition:color .15s;}
+.fc a:hover{color:var(--paper);}
+.fc address{font-style:normal;font-size:.9rem;
+  color:rgba(250,248,243,.58);line-height:1.62;}
+.footer-bottom{margin-top:1.8rem;display:flex;justify-content:space-between;
+  align-items:center;font-size:.75rem;
+  color:rgba(250,248,243,.26);flex-wrap:wrap;gap:.8rem;}
+
+/* responsive */
+@media(max-width:1040px){
+  .proof-grid{grid-template-columns:1fr 1fr;}
+  .steps-grid{grid-template-columns:1fr 1fr;}
+  .proj-grid{grid-template-columns:1fr 1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;gap:2rem;}
+  .svc-row{grid-template-columns:180px 1fr;gap:2rem;}
+  .crisis-inner{grid-template-columns:1fr;}
+}
+@media(max-width:780px){
+  .nav-links{display:none;}
+  .proof-grid,.steps-grid,.client-grid,.quote-grid{grid-template-columns:1fr;}
+  .proj-grid{grid-template-columns:1fr;}
+  .contact-grid{grid-template-columns:1fr;gap:2.5rem;}
+  .svc-row{grid-template-columns:1fr;gap:1rem;}
+  .footer-grid{grid-template-columns:1fr;}
+}
+</style>
+</head>
+<body>
+<div class="ref-banner">Reference Design &nbsp;·&nbsp; PerfectSpace Fitouts &nbsp;·&nbsp; <span>Home</span></div>
+<header class="site-header">
+  <div class="wrap nav">
+    <a href="index.html" class="nav-logo">
+      <img src="https://www.perfectspacefitout.ae/wp-content/uploads/2025/05/PerfectSpace-Fitouts-Logo-842x450-1.png" alt="PerfectSpace Fitouts"
+           onerror="this.style.display='none'">
+    </a>
+    <nav class="nav-links">
+      <a href="index.html" class="active">Home</a>
+      <a href="projects.html">Projects</a>
+      <a href="services.html">Services</a>
+      <a href="contact.html">Contact</a>
+      <a href="contact.html" class="nav-cta">Start the Conversation</a>
+    </nav>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg">
+    <span class="phl">[ Hero image — best completed interior from portfolio ]</span>
+  </div>
+  <div class="wrap hero-body">
+    <span class="eyebrow">Interior Fit-Out · Renovation · Landscaping · Joinery · Dubai</span>
+    <h1>Dubai's Interior Fit-Out Specialists</h1>
+        <h2 class="hero-sub">Built to Your Standard</h2>
+    <p class="lead">PerfectSpace delivers interior fit-out, renovation, landscaping, and design-build for residential properties, commercial spaces, and managed community projects across Dubai. Fixed price. Fixed programme. One point of contact from brief to handover.</p>
+    <div class="btn-row">
+      <a href="contact.html" class="btn btn-gold">Start the Conversation</a>
+      <a href="https://wa.me/971522411972" class="btn btn-ghost">WhatsApp Us</a>
+    </div>
+  </div>
+</section>
+
+<!-- HOW WE WORK -->
+<section class="section">
+  <div class="wrap">
+    <div class="sh">
+      <span class="eyebrow">How We Work</span>
+      <h2>Three commitments made before work begins.</h2>
+      <p>Every project is delivered under the same structure.</p>
+    </div>
+    <div class="proof-grid">
+      <div class="proof-item">
+        <h3>Fixed Price</h3>
+        <p>We provide a detailed bill of quantities and a fixed-price contract before works commence. The price does not change unless the scope changes — and any scope change is agreed in writing before additional work proceeds. There are no provisional sums and no open-ended cost items.</p>
+      </div>
+      <div class="proof-item">
+        <h3>Fixed Programme</h3>
+        <p>We provide a project programme at tender stage with a named completion date. That date is a commitment. We manage trades, suppliers, and authority approvals to protect it, and notify you before any decision point that needs your input.</p>
+      </div>
+      <div class="proof-item">
+        <h3>One Contact</h3>
+        <p>One project manager is accountable for your site from day one of works to handover. You have one number to call. You do not manage trades, suppliers, or building authority processes. If a problem arises on site, you hear about it with the solution.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CRISIS STRIP -->
+<div class="crisis-strip">
+  <div class="wrap">
+    <div class="crisis-inner">
+      <div>
+        <div class="crisis-label">Crisis Recovery</div>
+        <h3>We want to be your first choice. We know the market means that is not always possible.</h3>
+      </div>
+      <div>
+        <p>If your current fit-out has stalled, your contractor has stopped responding, or the work delivered does not match what was agreed — we can step in. We have done this before. The first step is a site visit to understand where things stand, without obligation. We give you an honest assessment before any decisions are made.</p>
+        <a href="contact.html" class="btn btn-ghost" style="margin-top:1.4rem;">Talk to Us About Your Situation</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- PORTFOLIO PREVIEW -->
+<section class="section alt">
+  <div class="wrap">
+    <div class="sh">
+      <span class="eyebrow">Our Work</span>
+      <h2>Residential, commercial, and common area projects across Dubai.</h2>
+      <p>Residential, commercial, and managed community projects across Dubai.</p>
+    </div>
+    <div class="proj-grid">
+      
+    <article class="proj-card" data-type="residential">
+      <div class="proj-thumb"><img src="https://www.perfectspacefitout.ae/wp-content/uploads/2025/07/Greens-Golf-Tower-1-1.jpg" alt="2-Bedroom Apartment — Golf Tower, The Greens, Dubai" loading="lazy"></div>
+      <div class="proj-body">
+        <span class="tag">The Greens, Dubai</span>
+        <h3>2-Bedroom Apartment — Golf Tower</h3>
+        <p>Complete interior fit-out including bespoke joinery, flooring, kitchen, bathrooms, and all finishing works.</p>
+        
+      </div>
+    </article>
+      
+    <article class="proj-card" data-type="residential">
+      <div class="proj-thumb"><img src="https://www.perfectspacefitout.ae/wp-content/uploads/2025/07/Maedows-9.jpg" alt="3-Bedroom Villa with Pool, The Meadows, Dubai" loading="lazy"></div>
+      <div class="proj-body">
+        <span class="tag">The Meadows, Dubai</span>
+        <h3>3-Bedroom Villa with Pool</h3>
+        <p>Complete interior fit-out across all internal spaces, with bespoke joinery, kitchen, and bathrooms.</p>
+        
+      </div>
+    </article>
+      
+    <article class="proj-card" data-type="residential">
+      <div class="proj-thumb"><img src="https://www.perfectspacefitout.ae/wp-content/uploads/2025/07/Arabian-Ranches-II-Villa-1.jpg" alt="Private Villa — Lila, Arabian Ranches II" loading="lazy"></div>
+      <div class="proj-body">
+        <span class="tag">Arabian Ranches II</span>
+        <h3>Private Villa — Lila</h3>
+        <p>Complete fit-out including open-plan living, bedrooms, bathrooms, custom storage, and MEP coordination.</p>
+        
+      </div>
+    </article>
+      
+    <article class="proj-card" data-type="residential">
+      <div class="proj-thumb"><img src="https://www.perfectspacefitout.ae/wp-content/uploads/2025/07/Golden-Palm-8.jpg" alt="Apartment — Golden Mile, Palm Jumeirah" loading="lazy"></div>
+      <div class="proj-body">
+        <span class="tag">Palm Jumeirah</span>
+        <h3>Apartment — Golden Mile</h3>
+        <p>Interior fit-out with custom joinery, premium finishes, and full project management.</p>
+        
+      </div>
+    </article>
+      
+    <article class="proj-card" data-type="residential">
+      <div class="proj-thumb"><img src="https://www.perfectspacefitout.ae/wp-content/uploads/2025/07/JBR-Rimal-1-1.jpg" alt="4-Bedroom Apartment — Rimal, JBR, Dubai" loading="lazy"></div>
+      <div class="proj-body">
+        <span class="tag">JBR, Dubai</span>
+        <h3>4-Bedroom Apartment — Rimal</h3>
+        <p>Full interior fit-out including kitchen, bathrooms, flooring, joinery, and lighting.</p>
+        
+      </div>
+    </article>
+      
+    <article class="proj-card" data-type="residential">
+      <div class="proj-thumb"><img src="https://www.perfectspacefitout.ae/wp-content/uploads/2025/07/Marina-Mansion-1.jpg" alt="3-Bedroom Apartment — Mansion, Dubai Marina" loading="lazy"></div>
+      <div class="proj-body">
+        <span class="tag">Dubai Marina</span>
+        <h3>3-Bedroom Apartment — Mansion</h3>
+        <p>Interior fit-out including custom joinery, kitchen, bathrooms, and full finishing works.</p>
+        
+      </div>
+    </article>
+    </div>
+    <div style="margin-top:2.4rem;">
+      <a href="projects.html" class="btn btn-ghost">View All Projects</a>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES OVERVIEW -->
+<section class="section">
+  <div class="wrap">
+    <div class="sh">
+      <span class="eyebrow">What We Do</span>
+      <h2>Five services. One accountable team.</h2>
+      <p>Interior fit-out and renovation are the core. Design, 3D visualisation, joinery, and landscaping are scoped to each project's requirements — and available as standalone commissions where needed.</p>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);">
+      <div style="background:var(--paper);padding:2.1rem 1.8rem;">
+        <span style="font-family:var(--serif);font-size:2rem;color:var(--gold-s);display:block;margin-bottom:.9rem;">01</span>
+        <h3 style="font-size:1.08rem;margin-bottom:.65rem;">Interior Fit-Out</h3>
+        <p style="font-size:.92rem;color:var(--grey);margin-bottom:.9rem;">Complete fit-out for apartments, villas, commercial spaces, and common areas. Shell and core to handover-ready, under one fixed-price contract.</p>
+        <a class="more" href="services.html#interior-fitout" style="font-size:.67rem;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:var(--gold-d);border-bottom:1px solid var(--gold-s);">Read more</a>
+      </div>
+      <div style="background:var(--paper);padding:2.1rem 1.8rem;">
+        <span style="font-family:var(--serif);font-size:2rem;color:var(--gold-s);display:block;margin-bottom:.9rem;">02</span>
+        <h3 style="font-size:1.08rem;margin-bottom:.65rem;">Renovation &amp; Refurbishment</h3>
+        <p style="font-size:.92rem;color:var(--grey);margin-bottom:.9rem;">Targeted works for existing properties — kitchens, bathrooms, full-unit upgrades, and common area refurbishment. Scoped and priced before anything begins.</p>
+        <a class="more" href="services.html#renovation" style="font-size:.67rem;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:var(--gold-d);border-bottom:1px solid var(--gold-s);">Read more</a>
+      </div>
+      <div style="background:var(--paper);padding:2.1rem 1.8rem;">
+        <span style="font-family:var(--serif);font-size:2rem;color:var(--gold-s);display:block;margin-bottom:.9rem;">03</span>
+        <h3 style="font-size:1.08rem;margin-bottom:.65rem;">Landscaping &amp; External Works</h3>
+        <p style="font-size:.92rem;color:var(--grey);margin-bottom:.9rem;">Garden design and installation, pool surrounds, external tiling, and shared outdoor areas for residential properties and managed communities.</p>
+        <a class="more" href="services.html#landscaping" style="font-size:.67rem;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:var(--gold-d);border-bottom:1px solid var(--gold-s);">Read more</a>
+      </div>
+      <div style="background:var(--paper);padding:2.1rem 1.8rem;">
+        <span style="font-family:var(--serif);font-size:2rem;color:var(--gold-s);display:block;margin-bottom:.9rem;">04</span>
+        <h3 style="font-size:1.08rem;margin-bottom:.65rem;">Design &amp; 3D Visualisation</h3>
+        <p style="font-size:.92rem;color:var(--grey);margin-bottom:.9rem;">We carry out a brief and site survey, agree the specification, and fix the price. We then produce detailed 3D renders so you see exactly what is being built before work begins.</p>
+        <a class="more" href="services.html#design" style="font-size:.67rem;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:var(--gold-d);border-bottom:1px solid var(--gold-s);">Read more</a>
+      </div>
+      <div style="background:var(--paper);padding:2.1rem 1.8rem;">
+        <span style="font-family:var(--serif);font-size:2rem;color:var(--gold-s);display:block;margin-bottom:.9rem;">05</span>
+        <h3 style="font-size:1.08rem;margin-bottom:.65rem;">Joinery</h3>
+        <p style="font-size:.92rem;color:var(--grey);margin-bottom:.9rem;">Custom cabinetry, wardrobes, kitchens, and built-in furniture designed and manufactured to specification. Designed as part of the fit-out, or as a standalone commission.</p>
+        <a class="more" href="services.html#joinery" style="font-size:.67rem;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:var(--gold-d);border-bottom:1px solid var(--gold-s);">Read more</a>
+      </div>
+      <div style="background:var(--ink);padding:2.1rem 1.8rem;display:flex;flex-direction:column;justify-content:center;">
+        <h3 style="font-size:1.25rem;color:var(--paper);margin-bottom:.8rem;">Full service detail.</h3>
+        <p style="font-size:.91rem;color:rgba(250,248,243,.6);margin-bottom:1.3rem;">How each service works, who it is for, and what is included as standard.</p>
+        <a href="services.html" class="btn btn-gold" style="align-self:flex-start;">All Services</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="section alt">
+  <div class="wrap">
+    <div class="sh">
+      <span class="eyebrow">What Clients Say</span>
+      <h2>The work, in their words.</h2>
+    </div>
+    <div class="quote-grid">
+      <div class="quote-ph"></div>
+      <div class="quote-ph"></div>
+      <div class="quote-ph"></div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section">
+  <div class="wrap">
+    <div class="sh center">
+      <span class="eyebrow">Frequently Asked Questions</span>
+      <h2>The questions clients ask first.</h2>
+    </div>
+    <div class="faq center">
+      <details><summary>How much does a fit-out cost in Dubai?<span class="ico">+</span></summary><p>Fit-out costs vary significantly depending on scope, specification, and property type. We prepare a detailed bill of quantities and a fixed-price contract specific to your brief, so you know the full cost before work begins. There are no open-ended estimates.</p></details>
+      <details><summary>How long does an apartment fit-out take in Dubai?<span class="ico">+</span></summary><p>A standard one-bedroom apartment typically takes 6 to 8 weeks from works commencement. Two and three-bedroom units range from 8 to 12 weeks depending on scope. We provide a fixed programme at tender stage with a named completion date before work begins.</p></details>
+      <details><summary>How do you handle materials and specification?<span class="ico">+</span></summary><p>We agree the specification with you — calibrated to the project type and price point — before the price is fixed. You are not presented with a locked material package. Materials can be client-sourced or contractor-recommended: they sit separately from the contract value, which gives you flexibility without affecting the contract structure. If preferences shift before works commence, the specification and price are updated before anything is ordered.</p></details>
+      <details><summary>Do you handle NOC and building authority approvals?<span class="ico">+</span></summary><p>Yes. We manage the NOC process with your building's facilities management team and coordinate any required municipality, developer, or civil defence approvals as part of our standard project management scope. This applies across all project types.</p></details>
+      <details><summary>What is the difference between fit-out and renovation?<span class="ico">+</span></summary><p>Fit-out refers to completing a bare or shell-and-core unit — installing all finishes, joinery, ceilings, and MEP from scratch. Renovation refers to upgrading or reconfiguring an already-finished space. PerfectSpace handles both, and we can advise which scope applies to your project.</p></details>
+      <details><summary>Can you take over a fit-out that has gone wrong?<span class="ico">+</span></summary><p>Yes. We are brought in regularly when a fit-out has stalled, a contractor has stopped responding, or the work delivered does not meet the agreed standard. The first step is a site visit to assess the position accurately. We give you a clear picture of where things stand before any decisions are made.</p></details>
+      <details><summary>Which areas of Dubai do you cover?<span class="ico">+</span></summary><p>We work across Dubai including The Greens, The Meadows, Arabian Ranches, Palm Jumeirah, Dubai Marina, JBR, Downtown Dubai, Business Bay, JLT, JVC, Meydan, Sustainable City, and newer developments across the city.</p></details>
+      <details><summary>Do you provide custom joinery?<span class="ico">+</span></summary><p>Yes. Custom joinery — wardrobes, cabinetry, kitchen furniture, and built-in pieces — is designed and manufactured as part of the fit-out scope or as a standalone commission. All joinery is designed as part of the 3D visualisation stage so you see the finished piece before it is built.</p></details>
+    </div>
+  </div>
+</section>
+
+
+<section class="cta-band">
+  <div class="wrap">
+    <h2>Let's Talk About Your Project</h2>
+    <p>Whether you are fitting out a new property, renovating an existing one, working on a commercial space, or managing a common area project — we will give you a clear scope, a realistic timeline, and a fixed price.</p>
+    <div class="btn-row" style="justify-content:center;">
+      <a href="contact.html" class="btn">Contact Us</a>
+      <a href="https://wa.me/971522411972" class="btn btn-ghost">WhatsApp Us</a>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo">
+          <img src="https://www.perfectspacefitout.ae/wp-content/uploads/2025/05/PerfectSpace-Fitouts-Logo-600x300_white.png" alt="PerfectSpace Fitouts"
+               onerror="this.style.display='none'">
+        </div>
+        <p class="footer-desc">PerfectSpace Fitouts is a Dubai-based interior fit-out and renovation specialist. We deliver residential, commercial, and managed community projects across the emirate — from shell and core to fully finished spaces — with a single point of contact from design through to completion.</p>
+        <div class="footer-bccd">
+          <div class="bccd-img">BCCD</div>
+          <!-- Replace .bccd-img with official badge: <img src="/wp-content/uploads/[bccd-badge].png" alt="BCCD Member" style="width:36px;height:auto"> -->
+          <div class="bccd-copy">
+            <strong>Proud Member</strong>
+            <span>British Chamber of Commerce Dubai</span>
+          </div>
+        </div>
+        <div class="footer-social">
+          <a href="https://www.instagram.com/perfectspace.fitout/" title="Instagram">IG</a>
+          <a href="https://www.linkedin.com/company/perfectspace-fitouts/" title="LinkedIn">LI</a>
+          <a href="https://www.facebook.com/people/PerfectSpace-Fitouts/61576746680421/" title="Facebook">FB</a>
+        </div>
+      </div>
+      <div class="fc">
+        <h4>Quicklinks</h4>
+        <a href="index.html">Home</a>
+        <a href="projects.html">Projects</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="fc">
+        <h4>Services</h4>
+        <a href="services.html#interior-fitout">Interior Fit-Out</a>
+        <a href="services.html#renovation">Renovation &amp; Refurbishment</a>
+        <a href="services.html#landscaping">Landscaping &amp; External Works</a>
+        <a href="services.html#design">Design &amp; 3D Visualisation</a>
+        <a href="services.html#joinery">Joinery</a>
+      </div>
+      <div class="fc">
+        <h4>Get In Touch</h4>
+        <address>Office 903, Yes Business Centre<br>Al Barsha 1, Dubai<br>United Arab Emirates</address>
+        <a href="mailto:info@perfectspacefitout.ae">info@perfectspacefitout.ae</a>
+        <a href="tel:+97145657891" class="contact-link">+971 4 565 7891</a>
+        <a href="https://wa.me/971522411972">WhatsApp</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 PerfectSpace Fitouts. All rights reserved.</span>
+      <span><a href="contact.html" style="color:inherit;">Legal</a></span>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
