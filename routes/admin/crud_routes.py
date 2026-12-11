@@ -3,7 +3,7 @@ from sqlalchemy.orm import Session
 
 from auth import get_current_user, require_admin
 from database import get_db
-from models import AdminUser, Document, Employee, Product, User
+from models import AdminUser, Document, Employee, OrderItem, Product, User
 from utils.files import save_file, serialize
 
 router = APIRouter(prefix="/api/admin", tags=["Admin CRUD"])
@@ -222,8 +222,18 @@ def delete_item(
             detail="Item not found",
         )
 
-    db.delete(item)
-    db.commit()
+    try:
+        if module == "products":
+            # Keep historical order details while removing the catalog link.
+            db.query(OrderItem).filter(
+                OrderItem.product_id == item_id
+            ).update({OrderItem.product_id: None}, synchronize_session="fetch")
+
+        db.delete(item)
+        db.commit()
+    except Exception:
+        db.rollback()
+        raise
 
     return {
         "message": "Deleted successfully"

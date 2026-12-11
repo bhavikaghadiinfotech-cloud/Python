@@ -3,14 +3,14 @@ from dotenv import load_dotenv
 
 load_dotenv()
 
-DATABASE_URL = os.getenv("DATABASE_URL")
-
-if not DATABASE_URL:
-    raise RuntimeError("DATABASE_URL is not configured")
+DATABASE_URL = os.getenv(
+    "DATABASE_URL",
+    "mysql+pymysql://root:@localhost/fastapi_demo1",
+)
 
 BASE_URL = os.getenv(
     "BASE_URL",
-    "http://127.0.0.1:8000",
+    "https://python-0zf9.onrender.com/",
 )
 
 SECRET_KEY = os.getenv(
